@@ -1,0 +1,6 @@
+2025-01-15 14:22:01 | INFO     | trading_bot | Logging initialised — file: logs/market_order_sample.log
+2025-01-15 14:22:01 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com timeout=10s
+2025-01-15 14:22:01 | INFO     | trading_bot.orders | MARKET order — BUY BTCUSDT qty=0.001
+2025-01-15 14:22:01 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1736951321042}
+2025-01-15 14:22:01 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4461161960,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Cb7ytekJ59ba26ce673e","price":"0","avgPrice":"42785.10000","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"42.78510","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"NONE","goodTillDate":0,"updateTime":1736951321089}
+2025-01-15 14:22:01 | INFO     | trading_bot.orders | MARKET order placed — orderId=4461161960 status=FILLED
